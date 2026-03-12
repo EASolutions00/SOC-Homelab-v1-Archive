@@ -1,0 +1,39 @@
+# ==============================
+# SECURITY - NEVER PUSH SECRETS
+# ==============================
+Lab-Secrets-OFFLINE.txt
+*secrets*
+*password*
+*credentials*
+*.key
+*.pem
+*.crt
+*.pfx
+*.p12
+
+# ==============================
+# LAB ARTIFACTS - TOO LARGE
+# ==============================
+*.iso
+*.ova
+*.ovf
+*.vmdk
+*.qcow2
+*.vhdx
+*.raw
+*.img
+
+# ==============================
+# OS JUNK
+# ==============================
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# ==============================
+# EDITOR FILES
+# ==============================
+.vscode/
+*.swp
+*.swo
+*~
