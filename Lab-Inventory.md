@@ -4,19 +4,19 @@ Lab Name: SOC-Homelab-2026
 - PVE-01
   - Hardware: OptiPlex 3090
   - CPU: i5-10500T
-  - RAM: 32GB
-  - Storage: 256GB NVMe, 500GB HDD
+  - RAM: 40GB
+  - Storage: 256GB NVMe(OS), 500GB HDD(Backup)
   - Role: Always-on SOC infrastructure
 
 - LAB-WS-01
   - Hardware: Ryzen 9 7950X workstation
   - RAM: 64GB
-  - Storage: 512GB OS NVMe, 1TB NVMe, 5TB HDD, 2TB HDD, external SSD
+  - Storage: 512GB NVMe(OS), 1TB NVMe, 5TB HDD, 2TB HDD, 512GB external SSD
   - Role: Enterprise/test VM host + analyst workstation
 
 2. Naming Standard
 - Infrastructure: FW-01, SOC-01, IR-01, DOC-01
-- Enterprise: DC-01, WIN11-01, WIN11-02, LINUX-01, ATTACK-01, FORENSICS-01
+- Enterprise: DC-01, WIN11-01, WIN11-02, LINUX-01, ATTACK-01
 
 3. Storage Layout
 - Active VMs: E:\Lab-VMs-Active
@@ -40,7 +40,6 @@ Lab Name: SOC-Homelab-2026
 - WIN11-02
 - LINUX-01
 - ATTACK-01
-- FORENSICS-01
 
 
 FW-01
