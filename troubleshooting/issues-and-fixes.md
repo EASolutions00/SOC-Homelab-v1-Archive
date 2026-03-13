@@ -63,3 +63,20 @@ Every problem encountered and resolved during the homelab build.
 - **Root cause:** Proxmox IP was 192.168.58.29, not .50
 - **Fix:** Used Proxmox web UI node shell instead
 - **Skill demonstrated:** Basic network troubleshooting, using alternative access methods
+
+### 9. .gitignore Named Incorrectly (.gitignore.md)
+- **Phase:** 4 (GitHub push)
+- **Symptom:** `git status` showed Lab-Secrets-OFFLINE.txt staged for commit
+- **Root cause:** File was named `.gitignore.md` instead of `.gitignore`
+- **Fix:** Renamed to `.gitignore` (no extension), unstaged all files, re-added
+- **Skill demonstrated:** Git security hygiene, credential protection
+- **Lesson:** Git only recognizes the exact filename `.gitignore` — no extensions
+
+### 10. Thin Pool Full — Snapshot Creation Failed
+- **Phase:** 4V (VICTIM-02 snapshot)
+- **Symptom:** `Cannot create new thin volume, free space in thin pool pve/data reached threshold`
+- **Root cause:** VICTIM-02 Windows install filled remaining thin pool space; pool at ~100%
+- **Fix:** Extended thin pool with remaining 16 GiB PV reserve: `lvextend -l +100%FREE pve/data`
+- **Prevention:** ATK-01 and all future VMs will use HDD storage instead of NVMe thin pool
+- **Skill demonstrated:** LVM thin pool management, capacity planning, emergency storage response
+- **Lesson:** Always track actual vs. provisioned space; thin provisioning hides real usage

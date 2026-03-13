@@ -1,7 +1,7 @@
 # Phase 4 — Windows Endpoint Deployment and Hardening
 
 ## Objectives
-- Deploy two Windows 10 endpoints on the isolated lab LAN
+- Deploy two Windows 11 endpoints on the isolated lab LAN
 - Install Sysmon for deep endpoint telemetry
 - Enable PowerShell Script Block Logging
 - Enable advanced Windows audit policies
@@ -11,8 +11,8 @@
 
 | VM | ID | OS | IP | Bridge | Disk |
 |----|-----|----|----|--------|------|
-| VICTIM-01 | 200 | Windows 10 Enterprise Eval | 10.10.10.10 | vmbr1 | 60 GiB |
-| VICTIM-02 | 201 | Windows 10 Enterprise Eval | 10.10.10.11 | vmbr1 | 40 GiB |
+| VICTIM-01 | 200 | Windows 11 Enterprise Eval | 10.10.10.10 | vmbr1 | 60 GiB |
+| VICTIM-02 | 201 | Windows 11 Enterprise Eval | 10.10.10.11 | vmbr1 | 40 GiB |
 
 ## Endpoint Hardening Applied (Both VMs)
 
